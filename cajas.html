@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+/*  1. Margen y relleno */
+.caja1 {
+  margin: 10px;          /* Espacio exterior */
+  padding: 10px;         /* Espacio interior */
+  background: lightblue; /* Fondo azul claro */
+  border: 1px solid blue;
+}
+/*  2. Borde visible */
+.caja2 {
+  border: 3px solid green;   /* Borde verde visible */
+  background: lightgreen;    /* Fondo verde claro */
+  padding: 10px;
+  margin: 10px;
+}
+/* 3. box-sizing aplicado */
+.caja3 {
+  width: 200px;              /* Ancho total deseado */
+  padding: 20px;             /* Espacio interno */
+  box-sizing: border-box;    /* Padding incluido en el ancho */
+  border: 3px solid gold;
+  background: khaki;
+  margin: 10px;
+}
+/* 4. Margen automático */
+.caja4 {
+  width: 200px;              /* Ancho fijo */
+  margin: 0 auto;            /* Centrada horizontalmente */
+  background: pink;          /* Fondo rosado */
+  border: 2px solid red;
+  padding: 10px;
+}
+
+/* 5. Display inline-block */
+.caja5 {
+  display: inline-block;     /* Permite estar en línea con otros elementos */
+  padding: 10px;             /* Espacio interno */
+  background: lightgray;     /* Fondo gris */
+  border: 2px solid black;   /* Borde negro */
+  margin: 5px;               /* Separación entre cajas */
+}
+</style>
+</head>
+
+<body>
+<h2> Modelo de Caja </h2>
+
+<!-- 1 -->
+<div class="caja1">
+  <strong>Ejemplo 1:</strong> Margen y relleno.<br>
+  Esta caja tiene espacio interno (padding) y externo (margin).
+</div>
+<!-- 2 -->
+<div class="caja2">
+  <strong>Ejemplo 2:</strong> Borde visible.<br>
+  Muestra cómo el borde forma parte del modelo de caja.
+</div>
+
+<!-- 3 -->
+<div class="caja3">
+  <strong>Ejemplo 3:</strong> box-sizing: border-box.<br>
+  El padding y el borde se incluyen dentro del ancho total (200px).
+</div>
+
+<!-- 4 -->
+<div class="caja4">
+  <strong>Ejemplo 4:</strong> Margen automático.<br>
+  Esta caja está centrada horizontalmente.
+</div>
+
+<!--5 -->
+<div class="caja5">Ejemplo 5-A</div>
+<div class="caja5">Ejemplo 5-B</div>
+<div class="caja5">Ejemplo 5-C</div>
+<br>
+
+</body>
+</html>
